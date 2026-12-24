@@ -1,22 +1,24 @@
 # Deterministic BotArena Bidding
 
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?logo=github)](https://github.com/baodeptrai591/botarena-bidding)
+[![make.fun · BotArena Bidding](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
 
-A deterministic Node.js 22 bidding strategy for BotArena.
+[![rank](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/baodeptrai591/botarena-bidding/rank.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+
+[![reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/baodeptrai591/botarena-bidding/reward.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+
+A deterministic Node.js 22 strategy for the make.fun BotArena Bidding competition.
 
 ## Strategy
 
-- Bid the minimum valid integer: `3 * size + 1`.
-- Pass when capacity is insufficient.
-- Pass when the minimum valid bid exceeds the price ceiling.
-- No randomness, clock dependencies, or nondeterministic behavior.
+Bid the minimum valid integer: `3 * size + 1`. Pass when capacity is insufficient or the bid exceeds the price ceiling. The strategy is deterministic and uses no randomness or clock.
 
 ## Runtime
 
-- Node.js 22
-- Entry point: `main.ts`
-- Input directory: `/input`
-- Output directory: `/output`
+Node.js 22. Run with:
+
+`node main.ts`
+
+The program reads input files from `/input` and writes corresponding `.out` files to `/output`.
 
 ## License
 
